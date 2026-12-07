@@ -1200,3 +1200,73 @@ margin:25px auto 0;
 }
 
 }
+
+/* MOBILE HERO FIX */
+@media (max-width: 768px) {
+
+  .hero {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    min-height: 100vh;
+    padding: 120px 0 35px;
+    background-position: center center;
+    background-size: cover;
+  }
+
+  .hero-content {
+    width: 90%;
+    max-width: 100%;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .hero-content h4 {
+    font-size: 13px;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+  }
+
+  .hero-content h1 {
+    font-size: clamp(30px, 9vw, 38px);
+    line-height: 1.2;
+    margin-bottom: 15px;
+  }
+
+  .hero-content p {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 22px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .btn1,
+  .btn2 {
+    width: 100%;
+    max-width: 280px;
+    text-align: center;
+    padding: 13px 20px;
+  }
+
+  .lead-form {
+    position: relative;
+    order: 2;
+    width: 90%;
+    max-width: 320px;
+    margin: 25px auto 0;
+    right: auto;
+    top: auto;
+    padding: 22px;
+  }
+
+  .lead-form h3 {
+    font-size: 23px;
+    margin-bottom: 18px;
+  }
+
+}
