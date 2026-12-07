@@ -1270,3 +1270,17 @@ margin:25px auto 0;
   }
 
 }
+
+/* Mobile Hero Image - Zoom & Center */
+
+@media (max-width: 768px) {
+
+    .hero {
+        background-color: #000;
+        background-image: url("https://affinitybelgravia.com/assets/home/home_slide2.jpg");
+        background-repeat: no-repeat;
+        background-position: center center;
+        background-size: auto 45%;
+    }
+
+}
