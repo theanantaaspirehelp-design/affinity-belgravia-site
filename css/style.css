@@ -102,12 +102,12 @@ nav ul li a:hover{
 
 .hero{
     position:relative;
-    height:100vh;
+    height:70vh;
     display:flex;
     align-items:center;
     justify-content:center;
     overflow:hidden;
-    background:url("https://affinitybelgravia.com/assets/home/home_slide2.jpg") center/cover;
+    background:#000 url("../images/Hero.jpg") center/130% auto no-repeat;
 }
 
 .overlay{
@@ -345,6 +345,66 @@ VIDEO SECTION
 /* ==========================
 STATS
 ========================== */
+
+/*==========================
+AMENITIES
+==========================*/
+
+.amenities-section{
+    background:#f8f8f8;
+}
+
+.amenity-groups{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:28px;
+}
+
+.amenity-card{
+    background:#fff;
+    border-radius:18px;
+    padding:32px 28px;
+    box-shadow:0 15px 40px rgba(0,0,0,.07);
+    border-top:4px solid #d6b25e;
+    transition:.35s;
+}
+
+.amenity-card:hover{
+    transform:translateY(-6px);
+}
+
+.amenity-card h3{
+    font-size:21px;
+    margin-bottom:18px;
+    color:#222;
+}
+
+.amenity-card ul li{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    color:#555;
+    font-size:15px;
+    margin-bottom:11px;
+}
+
+.amenity-card ul li i{
+    color:#c89f45;
+    width:20px;
+    text-align:center;
+}
+
+@media(max-width:992px){
+    .amenity-groups{
+        grid-template-columns:repeat(2,1fr);
+    }
+}
+
+@media(max-width:600px){
+    .amenity-groups{
+        grid-template-columns:1fr;
+    }
+}
 
 .stats{
     background:#111;
@@ -641,6 +701,28 @@ transform:translateX(0);
 transform:translateX(calc(-380px * 6));
 }
 
+}
+
+/*==========================
+SITE PLAN
+==========================*/
+
+.siteplan-section{
+    background:#f8f8f8;
+}
+
+.siteplan-img{
+    background:#fff;
+    border-radius:20px;
+    padding:20px;
+    box-shadow:0 20px 50px rgba(0,0,0,.08);
+    overflow:hidden;
+}
+
+.siteplan-img img{
+    width:100%;
+    height:auto;
+    border-radius:12px;
 }
 
 /*==========================
@@ -1171,71 +1253,35 @@ right:10px;
 }
 
 }
-/* Mobile Hero Layout */
-
-@media (max-width:768px){
-
-.hero{
-display:flex;
-flex-direction:column;
-height:auto;
-padding:120px 0 40px;
-}
-
-.hero-content{
-order:1;
-width:90%;
-margin:0 auto;
-text-align:center;
-}
-
-.lead-form{
-position:relative;
-order:2;
-right:auto;
-top:auto;
-width:90%;
-max-width:320px;
-margin:25px auto 0;
-}
-
-}
-
-/* MOBILE HERO FIX */
+/* Mobile Hero Fix */
 @media (max-width: 768px) {
 
   .hero {
+    height: auto;
+    min-height: 0;
+    padding: 105px 0 40px;
+    background-size: cover;
+    background-position: center top;
     display: flex;
     flex-direction: column;
-    height: auto;
-    min-height: 100vh;
-    padding: 120px 0 35px;
-    background-position: center center;
-    background-size: cover;
+    align-items: center;
+    justify-content: flex-start;
   }
 
   .hero-content {
+    order: 1;
     width: 90%;
-    max-width: 100%;
     margin: 0 auto;
     text-align: center;
   }
 
-  .hero-content h4 {
-    font-size: 13px;
-    letter-spacing: 2px;
-    margin-bottom: 12px;
-  }
-
   .hero-content h1 {
-    font-size: clamp(30px, 9vw, 38px);
+    font-size: 32px;
     line-height: 1.2;
-    margin-bottom: 15px;
   }
 
   .hero-content p {
-    font-size: 14px;
-    line-height: 1.6;
+    font-size: 15px;
     margin-bottom: 22px;
   }
 
@@ -1245,42 +1291,13 @@ margin:25px auto 0;
     gap: 12px;
   }
 
-  .btn1,
-  .btn2 {
-    width: 100%;
-    max-width: 280px;
-    text-align: center;
-    padding: 13px 20px;
-  }
-
   .lead-form {
-    position: relative;
     order: 2;
-    width: 90%;
-    max-width: 320px;
-    margin: 25px auto 0;
+    position: relative;
     right: auto;
-    top: auto;
-    padding: 22px;
+    width: 90%;
+    max-width: 340px;
+    margin: 25px auto 0;
+    padding: 25px;
   }
-
-  .lead-form h3 {
-    font-size: 23px;
-    margin-bottom: 18px;
-  }
-
-}
-
-/* Mobile Hero Image - Zoom & Center */
-
-@media (max-width: 768px) {
-
-    .hero {
-        background-color: #000;
-        background-image: url("https://affinitybelgravia.com/assets/home/home_slide2.jpg");
-        background-repeat: no-repeat;
-        background-position: center center;
-        background-size: auto 45%;
-    }
-
 }
