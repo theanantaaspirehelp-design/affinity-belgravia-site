@@ -205,11 +205,7 @@ if (leadPopup && leadClose && leadForm) {
 // ===========================
 
 function fireGoogleAdsConversion() {
-
-  gtag('event', 'conversion', {
-    'send_to': 'AW-16903182070/TNmmCOej7MocEPatiPw-'
-  });
-
+  // Conversion tracked via thankyou.html
 }
 
 // Hero Form
